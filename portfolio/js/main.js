@@ -454,7 +454,7 @@ var content = new Vue({
 
         experience: [
             {
-                tit: `設計副理`,
+                tit: `體驗設計科科長`,
                 company: `凱基證券`,
                 time: `2023/5~至今`,
                 jobList: `<ol>
