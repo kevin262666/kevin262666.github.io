@@ -455,7 +455,7 @@ var content = new Vue({
         ],
 
         experience: [
-            {tit:"體驗設計科科長(經理)",company:"永豐金證券 數位金融處 平台發展部",time:"2026/8~至今",jobList:"<ol><li>體驗設計科團隊管理</li><li>大戶豐APP UI/UX設計</li></ol>"},{tit:"副理",company:"台北富邦商業銀行股份有限公司",time:"2025/3~2026/7 1年5個月",jobList:"<ol><li>台北富邦銀行APP UI/UX設計</li><li>全產線整併</li><li>設計系統與設計主檔案維護</li><li>設計獎項報名(2026金點設計獎標章)</li><li>轉介平台：廠商溝通至設計檢視</li></ol>"},
+            {tit:"體驗設計科科長(經理)",company:"永豐金證券 數位金融處 平台發展部",time:"2026/8~至今",jobList:"<ol><li>體驗設計科團隊管理</li><li>大戶豐APP UI/UX設計</li><li>導入全AI設計作業模式</li></ol>"},{tit:"副理",company:"台北富邦商業銀行股份有限公司",time:"2025/3~2026/7 1年5個月",jobList:"<ol><li>台北富邦銀行APP UI/UX設計</li><li>全產線整併</li><li>設計系統與設計主檔案維護</li><li>設計獎項報名(2026金點設計獎標章)</li><li>轉介平台：廠商溝通至設計檢視</li></ol>"},
             {
                 tit: `設計組組長(副理)`,
                 company: `凱基證券`,
