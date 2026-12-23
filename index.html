@@ -45,7 +45,7 @@
         <meta name="twitter:card" content="summary_large_image" />
 
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-        <link rel="stylesheet" href="portfolio/css/style.css?v=20261223" />
+        <link rel="stylesheet" href="portfolio/css/style.css?v=20261223_2" />
 
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-RQJ7RK4ZNT"></script>
         <script>
@@ -567,18 +567,18 @@
                                 </div>
                             </div>
                             <ul class="experience-list">
-                                <li v-for="(item, index) in experience" data-aos="fade-left" :data-aos-delay="100 * index">
-                                    <div class="experience-list-tit">
-                                        {{item.tit}}
-                                    </div>
-                                    <div class="experience-list-company">
-                                        {{item.company}}
-                                    </div>
-                                    <div class="experience-list-time">
-                                        {{item.time}}
-                                    </div>
-                                    <div class="experience-list-jobList" v-html="item.jobList">
-                                        
+                                <li v-for="(item, index) in experience" data-aos="fade-left" :data-aos-delay="100 * index" :class="{'is-open': index === 0 || expOpen[index]}">
+                                    <template v-if="index === 0">
+                                        <div class="experience-list-tit">{{item.tit}}</div>
+                                        <div class="experience-list-company">{{item.company}}</div>
+                                    </template>
+                                    <button v-else type="button" class="experience-list-toggle" @click="toggleExp(index)" :aria-expanded="expOpen[index] ? 'true' : 'false'" :aria-controls="'expDetail' + index">
+                                        <span class="experience-list-tit">{{item.tit}}</span>
+                                        <span class="experience-list-company">{{item.company}}</span>
+                                    </button>
+                                    <div :id="'expDetail' + index" v-show="index === 0 || expOpen[index]">
+                                        <div class="experience-list-time">{{item.time}}</div>
+                                        <div class="experience-list-jobList" v-html="item.jobList"></div>
                                     </div>
                                 </li>
                             </ul>
@@ -1041,7 +1041,7 @@
             
         </div>
 
-        <script src="portfolio/js/main.min.js?v=20261223_8"></script>
+        <script src="portfolio/js/main.min.js?v=20261223_9"></script>
         
     </body>
 </html>

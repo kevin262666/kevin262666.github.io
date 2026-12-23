@@ -2,6 +2,8 @@ var content = new Vue({
     el: "#content",
     data: {
         windowWidth: window.innerWidth,
+        // 工作經歷手風琴：記錄哪幾筆已展開（現職固定展開）
+        expOpen: {},
 
         tab: [true, false],
 
@@ -437,6 +439,11 @@ var content = new Vue({
             })
                 .setTween(tween)
                 .addTo(new ScrollMagic.Controller());
+        },
+        toggleExp(index) {
+            this.$set(this.expOpen, index, !this.expOpen[index]);
+            // 區塊高度改變後，讓進場動畫重新計算觸發位置
+            this.$nextTick(() => window.AOS && AOS.refresh());
         },
         toggleTab(no) {
             this.tab = this.tab.map((_, index) => index === Number(no));
