@@ -257,6 +257,8 @@ var content = new Vue({
         tab: [true, false, false, false, false],
 
         uiDesign: [
+            {link:"https://apps.apple.com/tw/app/id1672219618",tit:"永豐金證券-大戶豐APP",img:"dawhoFeng.webp",website:"https://apps.apple.com/tw/app/id1672219618",behance:""},
+            {link:"https://apps.apple.com/tw/app/id6479990131",tit:"台北富邦銀行-Fubon+ 行動銀行APP",img:"fubonPlus.webp",website:"https://apps.apple.com/tw/app/id6479990131",behance:""},
             {
                 link: `https://www.behance.net/gallery/207095973/APP-Light-version`,
                 tit: `凱基證券下單APP Light version提案`,
