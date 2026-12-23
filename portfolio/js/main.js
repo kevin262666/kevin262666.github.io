@@ -228,7 +228,7 @@ var content = new Vue({
                 tit: `負責人`,
                 company: `卡普登設計工作室(自營)`,
                 time: `2019/7~2023/7 4年1個月`,
-                jobList: `<ol><li>YONA寵物凍乾：寵物食品MVP驗證</li><li>網站設計與切版接案</li></ol>`,
+                jobList: `<ol><li>YONA寵物凍乾：寵物食品MVP驗證，負責品牌與包裝設計、電商上架、廣告投放</li><li>網站設計與切版接案</li></ol>`,
             },
             {
                 tit: `資深網頁設計師(襄理)`,
