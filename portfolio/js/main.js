@@ -265,12 +265,10 @@ var content = new Vue({
                 behance: `https://www.behance.net/gallery/207095973/APP-Light-version`,
             },
             {
-                // link: `https://kevin262666.github.io/kgi/eWisdom/dist/#/`,
-                link: 'https://eventtest.kgi.com.tw/news/event/eWisdom/#/',
+                link: 'https://www.behance.net/gallery/204840059/-e()',
                 tit: `凱基證券-e智慧改版(智慧下單介面)`,
                 img: `eWisdom.png`,
-                // website: `https://kevin262666.github.io/kgi/eWisdom/dist/#/`,
-                website: 'https://eventtest.kgi.com.tw/news/event/eWisdom/#/',
+                website: '',
                 behance: `https://www.behance.net/gallery/204840059/-e()`,
             },
             {
